@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+    flex-direction: column;
+}
+
+.stopwatch{
+    background-color: black;
+    padding: 20px 24px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.TimerDisplay{
+    font-size: 50px;
+    font-weight: 500;
+    font-family: monospace;
+}
+
+.button{
+    margin-top: 20px;
+}
+
+.btn{
+    background: whitesmoke;
+    color: #fff;
+    padding: 12px 24px;
+    margin-inline: 10px;
+    border-radius: 8px;
+    background-color: var(--clr);
+}
